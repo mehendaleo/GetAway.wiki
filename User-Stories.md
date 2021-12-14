@@ -25,7 +25,7 @@
 ## About Links
 ### User Story
 * I want links to my GitHub and LinkedIn page so that potential hiring managers can learn more about me
-*** Acceptance Criteria
+### Acceptance Criteria
 * GitHub and LinkedIn links will appear on the main page of the site
 
 ***
