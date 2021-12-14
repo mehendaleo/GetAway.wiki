@@ -1,5 +1,4 @@
 ## Features
-***
 
 ### Full CRUD on Locations
 Create/Read/Update/Delete for locations made on the site
