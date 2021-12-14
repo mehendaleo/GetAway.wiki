@@ -1,3 +1,11 @@
+## README
+### User Story
+* I want a completed README to understand more about the project
+### Acceptance Criteria
+* The README is updated with info from the GitHub wiki page
+
+***
+
 ## Sign Up
 ### User Story
 * As an unregistered user, I want to be able to create an account and access the website by clicking the "sign up" button on the splash page
@@ -67,6 +75,42 @@
 ### Acceptance Criteria
 * Typing into the search bar will populate a dropdown with cities matching the input
 * Clicking on any result will redirect to a search page that shows all locations matching that city
+
+***
+
+## Favicon
+### User Story
+* As a user, I want to see a favicon so that the site is easily distinguishable in a list of tabs
+### Acceptance Criteria
+* The favicon is updated
+
+***
+
+## Deploy
+### User Story
+* I want to deploy to Heroku so I can make sure changes are consistent
+### Acceptance Criteria
+* The app has been deployed to Heroku
+
+***
+
+## About Links
+### User Story
+* I want links to my GitHub and LinkedIn page so that potential hiring managers can learn more about me
+*** Acceptance Criteria
+* GitHub and LinkedIn links will appear on the main page of the site
+
+***
+
+## Error Handling
+### User Story
+* I want to validate all forms being submitted so that users have a good experience using the site
+### Acceptance Criteria
+* Login - if the login is incorrect, a message displaying "incorrect credentials" will appear
+* Signup - if the email already exists, signup will fail
+
+
+
 
 
 
