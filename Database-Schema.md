@@ -1,1 +1,1 @@
-Placeholder
+![Database Schema](https://github.com/mehendaleo/GetAway/blob/main/react-app/public/getaway_db_schema.png?raw=true)
